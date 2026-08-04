@@ -1,0 +1,77 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tutorías personalizadas de dibujo y pintura con J. F. Céspedes, pionero de la ilustración en Costa Rica.">
+  <meta name="theme-color" content="#303421">
+  <title>J.F. Céspedes | Taller de dibujo y pintura</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@500;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <header class="site-header" id="inicio">
+    <a class="brand" href="#inicio" aria-label="Ir al inicio">
+      <span class="brand-mark" data-bind="brand.logo">J.F. Céspedes</span>
+      <span class="brand-tagline" data-bind="brand.tagline">Taller de dibujo y pintura</span>
+    </a>
+    <button class="menu-button" aria-expanded="false" aria-controls="site-nav"><span></span><span></span><span></span><span class="sr-only">Abrir menú</span></button>
+    <nav id="site-nav" class="site-nav" aria-label="Navegación principal">
+      <a href="#metodologia">Cómo funciona</a><a href="#trayectoria">Trayectoria</a><a href="#obras">Obras publicadas</a><a href="#membresia">Membresía</a><a href="#contacto">Contacto</a>
+    </nav>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-copy reveal">
+        <p class="eyebrow" data-bind="hero.eyebrow"></p>
+        <h1 data-bind="hero.title"></h1>
+        <p class="lead" data-bind="hero.text"></p>
+        <a class="button whatsapp-link" href="#" target="_blank" rel="noopener"><span class="wa-icon">◔</span><span data-bind="hero.button"></span></a>
+      </div>
+      <figure class="hero-image"><img src="assets/portada.webp" alt="J. F. Céspedes orientando a una estudiante durante una tutoría de dibujo" width="1800" height="1005" fetchpriority="high"></figure>
+    </section>
+
+    <section class="intro section-narrow reveal" id="metodologia">
+      <div><p class="section-kicker">Tutorías de dibujo y pintura</p><h2 data-bind="intro.title"></h2></div>
+      <p data-bind="intro.text"></p>
+    </section>
+
+    <section class="process section-wrap">
+      <div class="process-grid" id="steps"></div>
+      <figure class="wide-image reveal"><img src="assets/acompanamiento.webp" alt="Tutoría personalizada de dibujo" loading="lazy" width="1400" height="938"></figure>
+    </section>
+
+    <section class="trajectory section-wrap" id="trayectoria">
+      <div class="trajectory-copy reveal">
+        <p class="section-kicker">Trayectoria</p><h2 data-bind="trajectory.title"></h2><div id="trajectory-paragraphs"></div>
+      </div>
+      <figure class="portrait-image reveal"><img src="assets/trayectoria.webp" alt="J. F. Céspedes junto a un caballete" loading="lazy" width="1400" height="938"></figure>
+    </section>
+
+    <section class="works section-wrap" id="obras">
+      <div class="works-heading reveal"><div><p class="section-kicker">Creación editorial</p><h2 data-bind="works.title"></h2></div><p data-bind="works.text"></p></div>
+      <figure class="works-image reveal"><img src="assets/obras-publicadas.webp" alt="Selección de novelas gráficas publicadas de J. F. Céspedes" loading="lazy" width="1500" height="837"></figure>
+      <div class="work-tags" id="work-tags"></div>
+    </section>
+
+    <section class="membership" id="membresia">
+      <div class="membership-inner section-wrap">
+        <div class="membership-copy reveal"><p class="section-kicker light">Formación continua</p><h2 data-bind="membership.title"></h2><p data-bind="membership.intro"></p><div class="price"><strong data-bind="membership.price"></strong><span data-bind="membership.suffix"></span></div></div>
+        <div class="membership-card reveal"><ul id="benefits"></ul><a class="button button-light whatsapp-link" href="#" target="_blank" rel="noopener">Consultar disponibilidad</a></div>
+      </div>
+    </section>
+
+    <section class="contact section-wrap" id="contacto">
+      <div class="contact-copy reveal"><p class="section-kicker">Contacto</p><h2 data-bind="contact.title"></h2><p data-bind="contact.text"></p><p class="location" data-bind="contact.location"></p></div>
+      <a class="contact-card whatsapp-link reveal" href="#" target="_blank" rel="noopener"><span>WhatsApp</span><strong data-bind="contact.phoneDisplay"></strong><small>Escribinos ahora →</small></a>
+    </section>
+  </main>
+
+  <footer><span class="footer-logo" data-bind="brand.logo"></span><span data-bind="footer"></span><span>© <span id="year"></span></span></footer>
+  <a class="floating-wa whatsapp-link" href="#" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">WA</a>
+  <script src="content.js"></script><script src="script.js"></script>
+</body>
+</html>
